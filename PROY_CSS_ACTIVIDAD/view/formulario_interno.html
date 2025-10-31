@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pagina con  Estilos Internos</title>
+
+   <style>
+     <!---Estilos CSS internos --->
+     body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      color: #222;
+      padding: 30px;
+      margin: 0;
+      border: 5px solid #ccc;
+      border-radius: 15px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.3);
+      line-height: 1.6;
+      text-align: left;
+      scroll-behavior: smooth;
+    }
+
+    .texto1 {
+      display: block;
+      color: #1e3a8a;
+      background-color: #dbeafe;
+      font-size: 1.2rem;
+      font-weight: bold;
+      border-radius: 8px;
+      padding: 8px;
+      width: fit-content;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      text-shadow: 1px 1px 2px #0003;
+    }
+
+    .input-texto {
+      width: 250px;
+      height: 35px;
+      padding: 10px;
+      border: 2px solid #3b82f6;
+      border-radius: 8px;
+      background-color: #eff6ff;
+      color: #1e3a8a;
+      font-size: 1rem;
+      box-shadow: inset 0 0 4px rgba(0,0,0,0.2);
+      transition: 0.3s;
+      outline: none;
+    }
+
+    .selec {
+      width: 220px;
+      padding: 8px;
+      background-color: #d1fae5;
+      border: 2px solid #10b981;
+      border-radius: 6px;
+      color: #065f46;
+      font-size: 1rem;
+      cursor: pointer;
+      box-shadow: 2px 2px 6px rgba(0,0,0,0.2);
+      text-align: center;
+      appearance: none;
+    }
+
+    .titulo-musica {
+      display: block;
+      font-size: 1.3rem;
+      color: #facc15;
+      background-color: #1e293b;
+      padding: 5px 10px;
+      border-radius: 6px;
+      text-align: left;
+      text-decoration: underline wavy #f59e0b;
+      letter-spacing: 2px;
+      margin-top: 25px;
+    }
+
+    .radio {
+      transform: scale(1.3);
+      accent-color: #f59e0b;
+      margin: 10px;
+      cursor: pointer;
+      border: none;
+      background-color: transparent;
+      outline-offset: 3px;
+      transition: 0.3s;
+      filter: brightness(1);
+      appearance: auto;
+    }
+
+    .label-radio {
+      color: #78350f;
+      font-weight: bold;
+      font-size: 1rem;
+      letter-spacing: 1px;
+      text-transform: capitalize;
+      margin-right: 10px;
+      background-color: #fef3c7;
+      border-radius: 4px;
+      padding: 3px 8px;
+      box-shadow: 0 0 5px rgba(0,0,0,0.2);
+      cursor: pointer;
+    }
+
+    .titulo-frutas {
+      display: block;
+      font-size: 1.3rem;
+      font-weight: bold;
+      color: #831843;
+      background-color: #fce7f3;
+      padding: 5px 10px;
+      border-radius: 6px;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      text-shadow: 1px 1px 2px #0002;
+      margin-top: 20px;
+    }
+
+    .chek {
+      accent-color: #ec4899;
+      transform: scale(1.3);
+      cursor: pointer;
+      margin: 10px;
+      outline: 1px solid #ec4899;
+      outline-offset: 3px;
+      background-color: transparent;
+      border-radius: 50%;
+      appearance: auto;
+    }
+
+    .label-check {
+      color: #9d174d;
+      font-size: 1rem;
+      font-weight: bold;
+      text-transform: capitalize;
+      background-color: #fce7f3;
+      padding: 5px 8px;
+      border-radius: 5px;
+      box-shadow: 0 0 5px rgba(0,0,0,0.2);
+      margin-right: 15px;
+      cursor: pointer;
+    }
+    .boton {
+      display: inline-block;
+      background-color: #2563eb;
+      color: #fff;
+      padding: 10px 20px;
+      font-size: 1rem;
+      font-weight: bold;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      transition: background-color 0.3s, transform 0.2s;
+    }
+   </style>
+</head>
+
+<body>
+  <br>
+  <!--Acontinuccin creamos los elemntos html 
+   solicitados en esta ocacion con sus respectivas classes para darles estilo de 
+   forma interna en head y de forma externa con un css externo-->
+  <h1 class="Titulos">
+    Pagina con Estilos Internos
+  </h1>
+  <br><br>
+   <form action="registro.html" method="post" >
+      <label class="texto1" for="texto">Ingrese el texto</label>
+    <input class="texto" type="text" id="texto" name="texto" placeholder="Escribe aqui" pattern="[a-z,A-Z]{5}" required>
+    <br><br>
+    <label class="titulos" for="Peliculas">Genero Peliculas</label>
+    <hr>
+    <select class="selec" name="opcionesPeliculas" id="opcionesPeliculas" required>
+        <option value="" selected></option>
+        <option value="opcion1">Terror</option>
+        <option value="opcion2">Comedia</option>
+        <option value="opcion3">Accion</option>
+    </select>
+    <br><br><hr>
+    <label class="titulos" for="musica">musica</label><br>
+    <label class="titulos" for="rock">rock</label>
+    <input class="radio" type="radio" id="j" name="musicas" value="">
+    <label class="titulos" for="radio">salsa</label>
+    <input class="radio" type="radio" id="radio" name="musicas" value="">
+    <hr>
+    <br><br>
+    <label class="titulos" for="frutas">Frutas</label>
+    
+    <label class="titulos" for="mango">mango</label>
+    <input clas="chek" type="checkbox" id="mango" name="opcion" value="mango">  
+    <label class="titulos" for="naranja">naranja</label>
+     <input class="chek" type="checkbox" id="naranja" name="opcion" value="naranja">
+    <br><br>
+    <button class="boton">enviar</button>
+   </form>
+</body>
+</html>

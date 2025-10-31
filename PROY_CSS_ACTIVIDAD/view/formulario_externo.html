@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagina con estilos Externos</title>
+    <link rel="stylesheet" href="../public/css/estilos.css"><!--link a estilos.css-->
+</head>
+<body>
+    <br>
+  <h1 class="Titulos">
+    Pagina con Estilos Externos
+  </h1>
+  <br><br>
+  <!--Acontinuccin creamos los elemntos html 
+   solicitados en esta ocacion con sus respectivas classes para darles estilo de 
+   forma interna en head y de forma externa con un css externo-->
+     <form action="registro.html" method="post" >
+      <label class="texto1" for="texto">Ingrese el texto</label>
+    <input class="texto" type="text" id="texto" name="texto" placeholder="Escribe aqui" pattern="[a-z,A-Z]{5}">
+    <br><br>
+    <label class="titulos" for="Peliculas">Genero Peliculas</label>
+    <hr>
+    <select class="selec" name="opcionesPeliculas" id="opcionesPeliculas">
+        <option value="" selected></option>
+        <option value="opcion1">Terror</option>
+        <option value="opcion2">Comedia</option>
+        <option value="opcion3">Accion</option>
+    </select>
+    <br><br><hr>
+    <label class="titulos" for="musica">musica</label><br>
+    <label class="titulos" for="rock">rock</label>
+    <input class="radio" type="radio" id="j" name="musicas" value="">
+    <label class="titulos" for="radio">salsa</label>
+    <input class="radio" type="radio" id="radio" name="musicas" value="">
+    <hr>
+    <br><br>
+    <label class="titulos" for="frutas">Frutas</label>
+    
+    <label class="titulos" for="mango">mango</label>
+    <input clas="chek" type="checkbox" id="mango" name="opcion" value="mango">  
+    <label class="titulos" for="naranja">naranja</label>
+     <input class="chek" type="checkbox" id="naranja" name="opcion" value="naranja">
+    <br><br>
+    <button class="boton">enviar</button>
+   </form>
+    
+
+</body>
+</html> 
